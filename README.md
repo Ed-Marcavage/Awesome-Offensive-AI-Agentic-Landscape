@@ -566,7 +566,8 @@
 | 8 | [Eyadkelleh/awesome-skills-security](https://github.com/Eyadkelleh/awesome-skills-security) | 407 | Eyadkelleh | SecLists 衍生的 Agent Skill 合集；与 Skills 章节交叉收录，不合并计数 |
 | 9 | [simon-p-j-r/LLM4Pentest](https://github.com/simon-p-j-r/LLM4Pentest) | 388 | simon-p-j-r | 《Hackers or Hallucinators?》关联资源汇编：论文、工具与基准；不是可执行 Agent |
 | 10 | [skyvanguard/awesome-ai-pentesting](https://github.com/skyvanguard/awesome-ai-pentesting) <small>*⭐新补充*</small> | 119 | skyvanguard | 主体为自主渗透 Agent、安全 MCP、侦察 / CTF / 漏洞分析，MIT；**另含 AI 系统自身安全（提示注入、越狱、护栏）与 LLM 红队测试大类**，按本文主线只取渗透相关部分，不整体当作进攻资源。README 列出 12 个月无提交的 Unmaintained 区，引用前需核对条目现状 |
-| 11 | [gmh5225/awesome-ai-security](https://github.com/gmh5225/awesome-ai-security) | 66 | gmh5225 | 面向安全研究的 AI 资源索引 |
+| 11 | [Ed-Marcavage/awesome-security-agent-harnesses](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses) | 105 | Ed-Marcavage | 开源安全 Agent harness 索引：代码审计、渗透测试、Fuzzing / 漏洞挖掘、AIxCC CRS、AI SOC、Agent 沙箱、靶场与 Benchmark，CC0 |
+| 12 | [gmh5225/awesome-ai-security](https://github.com/gmh5225/awesome-ai-security) | 66 | gmh5225 | 面向安全研究的 AI 资源索引 |
 
 > 本轮按精确 Stars 重排，新增此前已作为论文来源引用、但未进入此表的 tmylla 清单。原 [ox01024/awesome-offensive-security-ai](https://github.com/ox01024/awesome-offensive-security-ai) 本次可访问、29 Stars；修正此前将 404 直接断言为“作者删除”的表述，暂不重新纳入精选。本轮增补 `skyvanguard/awesome-ai-pentesting`（119，精确值），**10 → 11**；其“AI Security / Securing AI Systems”与“Red Team & Offensive AI”分区主要面向 LLM 自身安全，仅作辅助来源，不据此计入本文章节。资源汇编是发现入口，不替代项目官方文档与论文原文核验。
 > *Lists are discovery sources, not primary evidence. One list was added (10 → 11); its AI-system-security sections serve only as secondary leads. The previously inaccessible ox01024 repository is now reachable; a prior 404 did not establish deletion. Stars are sorted before rounding; cross-listed resources are counted per section.*
@@ -584,7 +585,7 @@
 - **论文 / Papers**：**139** 篇（A 70 / B 20 / C 39 / D 10），覆盖 **2023-06 → 2026-11**；本轮新增 D 段「蜜罐与欺骗防御（防御侧）」10 篇（含 SoK 综述），供进攻型研究对照防御措施，A/B/C 历史条目未改。
 - **Benchmark**：**15** 个，覆盖 **2023-06 → 2026-10**；包括托管平台、完整研究资源、演示和网站入口，公开/复现状态见表。KaliBench 为单命令工具调用评测，不与端到端渗透基准横向比较。
 - **商业产品 / Commercial**：**32** 条（国内 12 + 海外精选 20）。国内表新增腾讯云「无境」并把微步在线调至首位，国内节整体前置到国外节之前；海外表此前替换 2 条（Veria、Dreadnode 进；Theori、Cohere Cyber 原 AISLE 出），行数保持 20。国内部分多处仍处邀测或交付待核，不等于 32 项都可自助购买。
-- **Awesome Lists**：**11** 个；索引与 Skills 可交叉计入各章，不冒充独立可执行 Agent。新增 `skyvanguard/awesome-ai-pentesting`（119），其 AI 系统安全分区仅作辅助来源。
+- **Awesome Lists**：**12** 个；索引与 Skills 可交叉计入各章，不冒充独立可执行 Agent。新增 `skyvanguard/awesome-ai-pentesting`（119），其 AI 系统安全分区仅作辅助来源。
 - **主要语言**：Python、TypeScript、Go，以及新增 Rust 项目；本轮未完整统计语言占比，撤下旧估计比例。
 - **领域趋势 / Trends**：
   - **2023–2024**：从工具调用探索到 CTF、交互式与真实漏洞基准。
